@@ -1,0 +1,9 @@
+[package]
+name = "atto-discovery"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+atto-fencing = { git = "https://github.com/atto-open-infra/atto-fencing.rs.git", rev = "503abd0f3f53f48993d4e1487af89aaedece08df" }
+atto-object-store = { git = "https://github.com/atto-open-infra/atto-object-store.rs.git", rev = "401689d9b568f9afca3654e0006a25e2abb3cc9c" }
